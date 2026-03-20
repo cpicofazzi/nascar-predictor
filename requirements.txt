@@ -1,0 +1,17 @@
+pandas
+polars
+xgboost
+streamlit
+pulp
+scikit-learn
+requests
+beautifulsoup4
+playwright
+sqlalchemy
+plotly
+schedule
+lightgbm
+catboost
+torch
+pytorch-forecasting
+pytorch-lightning
